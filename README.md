@@ -1,7 +1,6 @@
 # Hi 👋 I'm Chutipon
 
-💻 Aspiring Fullstack Developer  
-📚 Currently learning Web Development  
+📚 Currently learning
 🚀 Building projects and improving coding skills  
 
 I am a student who is passionate about **programming and web development**.  
